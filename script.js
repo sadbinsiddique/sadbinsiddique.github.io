@@ -49,3 +49,122 @@ document.addEventListener('keydown', function(event) {
 });
 
 document.querySelector('#current-year').textContent = new Date().getFullYear();
+
+function initializeAutoCarousel(carousel, trackSelector, cardSelector, advanceByVisibleSet) {
+    if (!carousel) {
+        return;
+    }
+
+    var track = carousel.querySelector(trackSelector);
+    if (!track) {
+        return;
+    }
+
+    var cards = Array.from(track.querySelectorAll(cardSelector));
+
+    if (!cards.length) {
+        return;
+    }
+
+    var rotationPaused = reducedMotion.matches;
+    var rotationHovered = false;
+    var rotationFocused = false;
+    var rotationTimer = null;
+    var rotationDirection = 1;
+
+    function getStepDistance() {
+        var gap = parseFloat(window.getComputedStyle(track).gap) || 0;
+        var step = cards[0].getBoundingClientRect().width + gap;
+        var visibleCount = advanceByVisibleSet ? Math.max(1, Math.round(track.clientWidth / step)) : 1;
+        return step * visibleCount;
+    }
+
+    function move(direction) {
+        track.scrollBy({
+            left: direction * getStepDistance(),
+            behavior: reducedMotion.matches ? 'auto' : 'smooth'
+        });
+    }
+
+    function advance() {
+        var maxScroll = track.scrollWidth - track.clientWidth;
+        var target = track.scrollLeft + rotationDirection * getStepDistance();
+
+        if (target >= maxScroll - 1) {
+            target = maxScroll;
+            rotationDirection = -1;
+        } else if (target <= 1) {
+            target = 0;
+            rotationDirection = 1;
+        }
+
+        track.scrollTo({
+            left: target,
+            behavior: reducedMotion.matches ? 'auto' : 'smooth'
+        });
+    }
+
+    function refreshRotation() {
+        window.clearInterval(rotationTimer);
+        var isPaused = rotationPaused || rotationHovered || rotationFocused || reducedMotion.matches;
+
+        if (isPaused) {
+            return;
+        }
+
+        rotationTimer = window.setInterval(advance, 2500);
+    }
+
+    track.addEventListener('keydown', function(event) {
+        if (event.code === 'Space') {
+            event.preventDefault();
+            rotationPaused = !rotationPaused;
+            rotationHovered = false;
+            rotationFocused = false;
+            refreshRotation();
+        } else if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+            event.preventDefault();
+            move(event.key === 'ArrowRight' ? 1 : -1);
+        }
+    });
+
+    carousel.addEventListener('pointerenter', function() {
+        rotationHovered = true;
+        refreshRotation();
+    });
+
+    carousel.addEventListener('pointerleave', function() {
+        rotationHovered = false;
+        refreshRotation();
+    });
+
+    carousel.addEventListener('focusin', function() {
+        rotationFocused = true;
+        refreshRotation();
+    });
+
+    carousel.addEventListener('focusout', function(event) {
+        if (!carousel.contains(event.relatedTarget)) {
+            rotationFocused = false;
+            refreshRotation();
+        }
+    });
+
+    reducedMotion.addEventListener('change', function(event) {
+        rotationPaused = event.matches;
+        refreshRotation();
+    });
+    refreshRotation();
+}
+
+initializeAutoCarousel(
+    document.querySelector('.credential-carousel'),
+    '.credentials-track',
+    '.credential-card'
+);
+initializeAutoCarousel(
+    document.querySelector('.project-carousel'),
+    '.projects-track',
+    '.project-card',
+    true
+);

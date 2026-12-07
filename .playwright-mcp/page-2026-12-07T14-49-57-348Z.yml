@@ -1,0 +1,166 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#home"
+  - button "Scroll to top":
+    - generic [aria-hidden]: 
+  - navigation "Main navigation" [ref=e3]:
+    - generic [ref=e4]:
+      - link "Portfolio home" [ref=e6] [cursor=pointer]:
+        - /url: "#home"
+        - text: Portfolio.
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Home" [ref=e9] [cursor=pointer]:
+            - /url: "#home"
+        - listitem [ref=e10]:
+          - link "About" [ref=e11] [cursor=pointer]:
+            - /url: "#about"
+        - listitem [ref=e12]:
+          - link "Services" [ref=e13] [cursor=pointer]:
+            - /url: "#services"
+        - listitem [ref=e14]:
+          - link "Skills" [ref=e15] [cursor=pointer]:
+            - /url: "#skills"
+        - listitem [ref=e16]:
+          - link "Teams" [ref=e17] [cursor=pointer]:
+            - /url: "#teams"
+        - listitem [ref=e18]:
+          - link "Contact" [ref=e19] [cursor=pointer]:
+            - /url: "#contact"
+      - text: 
+  - main [ref=e20]:
+    - generic [ref=e23]:
+      - generic [ref=e24]: Hello, my name is
+      - generic [ref=e25]: Sad Bin Siddique
+      - generic [ref=e26]: And I'm a D|
+      - link "Let’s work together" [ref=e27] [cursor=pointer]:
+        - /url: "#contact"
+        - text: Let’s work together
+        - generic [aria-hidden] [ref=e28]: ↗
+    - generic [ref=e30]:
+      - heading "About me who i am" [level=2] [ref=e31]
+      - generic [ref=e32]:
+        - img "Portrait of Sad Bin Siddique" [ref=e34]
+        - generic [ref=e35]:
+          - generic [ref=e36]: I'm Sad Bin Siddique and I'm a D|
+          - paragraph [ref=e37]: I’m a Student of American International University-Bangladesh in Computer Science Engineering Department. Since 2021 It’s on going prosses right now. Now a days I have share my Code & Knowledge with Others and Build Minor and Major Projects.
+          - link "Let’s connect" [ref=e38] [cursor=pointer]:
+            - /url: "#contact"
+            - text: Let’s connect
+            - generic [aria-hidden] [ref=e39]: ↗
+    - generic [ref=e41]:
+      - heading "My services what i provide" [level=2] [ref=e42]
+      - generic [ref=e43]:
+        - generic [ref=e45]:
+          - generic [aria-hidden] [ref=e46]: 
+          - generic [ref=e47]: Web Design
+        - generic [ref=e49]:
+          - generic [aria-hidden] [ref=e50]: 
+          - generic [ref=e51]: Advertising
+        - generic [ref=e53]:
+          - generic [aria-hidden] [ref=e54]: 
+          - generic [ref=e55]: Apps Design
+    - generic [ref=e57]:
+      - heading "My skills what i know" [level=2] [ref=e58]
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - generic [ref=e61]: My creative skills & experiences.
+          - paragraph [ref=e62]: I design and develop experieces thats make people's lives simple.
+          - link "Explore services" [ref=e63] [cursor=pointer]:
+            - /url: "#services"
+            - text: Explore services
+            - generic [aria-hidden] [ref=e64]: ↗
+        - generic [ref=e65]:
+          - generic [ref=e67]:
+            - generic [ref=e68]: Python
+            - generic [ref=e69]: 90%
+          - generic [ref=e72]:
+            - generic [ref=e73]: HTML
+            - generic [ref=e74]: 60%
+          - generic [ref=e77]:
+            - generic [ref=e78]: Java
+            - generic [ref=e79]: 80%
+          - generic [ref=e82]:
+            - generic [ref=e83]: C++
+            - generic [ref=e84]: 50%
+          - generic [ref=e87]:
+            - generic [ref=e88]: MySQL
+            - generic [ref=e89]: 70%
+    - generic [ref=e92]:
+      - heading "My teams who with me" [level=2] [ref=e93]
+      - generic [ref=e94]:
+        - generic [ref=e96]:
+          - generic [ref=e99]:
+            - img "MD Alamin Hossen" [ref=e100]
+            - generic [ref=e101]: MD.Alamin Hossen
+          - generic [ref=e104]:
+            - img "Najib Hossain" [ref=e105]
+            - generic [ref=e106]: Najib Hossain
+          - generic [ref=e109]:
+            - img "Sakibur Rahman Sakib" [ref=e110]
+            - generic [ref=e111]: Sakibur Rahman Sakib
+          - generic [ref=e114]:
+            - img "Sad Bin Siddique" [ref=e115]
+            - generic [ref=e116]: Sad Bin Siddique
+          - generic [ref=e119]:
+            - img "MD Alamin Hossen" [ref=e120]
+            - generic [ref=e121]: MD.Alamin Hossen
+          - generic [ref=e124]:
+            - img "Najib Hossain" [ref=e125]
+            - generic [ref=e126]: Najib Hossain
+          - generic [ref=e129]:
+            - img "Sakibur Rahman Sakib" [ref=e130]
+            - generic [ref=e131]: Sakibur Rahman Sakib
+          - generic [ref=e134]:
+            - img "Sad Bin Siddique" [ref=e135]
+            - generic [ref=e136]: Sad Bin Siddique
+          - generic [ref=e139]:
+            - img "MD Alamin Hossen" [ref=e140]
+            - generic [ref=e141]: MD.Alamin Hossen
+          - generic [ref=e144]:
+            - img "Najib Hossain" [ref=e145]
+            - generic [ref=e146]: Najib Hossain
+        - generic [ref=e147]:
+          - button [ref=e148] [cursor=pointer]
+          - button [ref=e149] [cursor=pointer]
+    - generic [ref=e151]:
+      - heading "Contact me get in touch" [level=2] [ref=e152]
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - generic [ref=e155]: Get in Touch
+          - paragraph [ref=e156]: Thank You, Wherever & whenever you need me. I am here for you-contact me for all your support needs, be it technical, general queries or information support.
+          - generic [ref=e157]:
+            - generic [ref=e158]:
+              - generic [aria-hidden] [ref=e159]: 
+              - generic [ref=e160]:
+                - generic [ref=e161]: Name
+                - generic [ref=e162]: Sad Bin Siddique
+            - generic [ref=e163]:
+              - generic [aria-hidden] [ref=e164]: 
+              - generic [ref=e165]:
+                - generic [ref=e166]: Address
+                - generic [ref=e167]: Dhaka, Bangladesh
+            - generic [ref=e168]:
+              - generic [aria-hidden] [ref=e169]: 
+              - generic [ref=e170]:
+                - generic [ref=e171]: Email
+                - generic [ref=e172]: sadbinsiddique@gmail.com
+        - generic [ref=e173]:
+          - generic [ref=e174]: Message me
+          - generic [ref=e175]:
+            - generic [ref=e176]:
+              - textbox "Name" [ref=e178]:
+                - /placeholder: Name…
+              - textbox "Email" [ref=e180]:
+                - /placeholder: Email…
+            - textbox "Subject" [ref=e182]:
+              - /placeholder: Subject…
+            - textbox "Message" [ref=e184]:
+              - /placeholder: Your message…
+            - button "Send message" [ref=e186] [cursor=pointer]
+  - contentinfo [ref=e187]:
+    - generic [ref=e188]:
+      - text: Created by
+      - link "Siam" [ref=e189] [cursor=pointer]:
+        - /url: https://sadbinsiddique.github.io
+      - text: · © 2021–2026 All rights reserved.

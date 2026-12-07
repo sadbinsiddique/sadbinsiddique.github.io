@@ -1,0 +1,366 @@
+- generic [active] [ref=f2e1]:
+  - link "Skip to content" [ref=f2e2] [cursor=pointer]:
+    - /url: "#home"
+  - button "Scroll to top":
+    - generic [aria-hidden]: 
+  - navigation "Main navigation" [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - link "Portfolio home" [ref=f2e6] [cursor=pointer]:
+        - /url: "#home"
+        - text: Portfolio.
+      - list [ref=f2e7]:
+        - listitem [ref=f2e8]:
+          - link "Home" [ref=f2e9] [cursor=pointer]:
+            - /url: "#home"
+        - listitem [ref=f2e10]:
+          - link "About" [ref=f2e11] [cursor=pointer]:
+            - /url: "#about"
+        - listitem [ref=f2e12]:
+          - link "Experience" [ref=f2e13] [cursor=pointer]:
+            - /url: "#experience"
+        - listitem [ref=f2e14]:
+          - link "Projects" [ref=f2e15] [cursor=pointer]:
+            - /url: "#projects"
+        - listitem [ref=f2e16]:
+          - link "Skills" [ref=f2e17] [cursor=pointer]:
+            - /url: "#skills"
+        - listitem [ref=f2e18]:
+          - link "Certifications" [ref=f2e19] [cursor=pointer]:
+            - /url: "#certifications"
+        - listitem [ref=f2e20]:
+          - link "Contact" [ref=f2e21] [cursor=pointer]:
+            - /url: "#contact"
+      - text: 
+  - main [ref=f2e22]:
+    - generic [ref=f2e24]:
+      - img "Portrait of Sad Bin Siddique" [ref=f2e26]
+      - generic [ref=f2e27]:
+        - heading "Sad Bin Siddique" [level=1] [ref=f2e28]
+        - generic [ref=f2e29]: Software Engineer & ML Engineer
+        - paragraph [ref=f2e30]: Computer Science graduate with 6 months of hands-on software engineering experience, building scalable backend systems, production web platforms, and machine-learning research projects.
+        - button "Download CV" [ref=f2e32] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f2e33]: 
+          - text: Download CV
+        - generic "Professional profiles" [ref=f2e34]:
+          - link "GitHub" [ref=f2e35] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique
+            - generic [aria-hidden] [ref=f2e36]: 
+          - link "LinkedIn" [ref=f2e38] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/sadbinsiddique
+            - generic [aria-hidden] [ref=f2e39]: 
+          - link "ORCID" [ref=f2e41] [cursor=pointer]:
+            - /url: https://orcid.org/0009-0004-7252-4177
+            - generic [aria-hidden] [ref=f2e42]: 
+          - link "Kaggle" [ref=f2e44] [cursor=pointer]:
+            - /url: https://www.kaggle.com/sadbinsiddique
+            - generic [aria-hidden] [ref=f2e45]: 
+    - generic [ref=f2e48]:
+      - heading "About me who i am" [level=2] [ref=f2e49]
+      - generic [ref=f2e50]:
+        - generic [ref=f2e52]:
+          - generic [ref=f2e53]: Education
+          - heading "American International University–Bangladesh" [level=3] [ref=f2e54]
+          - paragraph [ref=f2e55]: B.Sc. in Computer Science & EngineeringMajor in Computational Theory
+          - generic [ref=f2e56]: American International University–Bangladesh2021–2026 · CGPA 3.02 / 4.00
+        - generic [ref=f2e57]:
+          - generic [ref=f2e58]: Research-minded engineer, focused on useful outcomes.
+          - paragraph [ref=f2e59]: I build maintainable software and machine-learning systems, bringing research ideas into practical applications. My work spans backend architecture, web platforms, and deep-learning pipelines. I founded CognizeX and lead its Deep Fusion Cell. My research interests include computer vision, natural language processing, spatial and spectral learning, graph machine learning, neural architecture search, and multimodal systems.
+          - generic "Research interests" [ref=f2e60]:
+            - generic [ref=f2e61]: Computer Vision
+            - generic [ref=f2e62]: Natural Language Processing
+            - generic [ref=f2e63]: Graph ML
+            - generic [ref=f2e64]: Neural Architecture Search
+            - generic [ref=f2e65]: Diffusion GNNs
+            - generic [ref=f2e66]: Multimodal AI
+            - generic [ref=f2e67]: Domain-specific LLMs
+          - link "Explore selected work" [ref=f2e68] [cursor=pointer]:
+            - /url: "#projects"
+            - text: Explore selected work
+            - generic [aria-hidden] [ref=f2e69]: ↗
+    - generic [ref=f2e71]:
+      - heading "Experience CAREER HISTORY" [level=2] [ref=f2e72]
+      - generic [ref=f2e73]:
+        - article [ref=f2e74]:
+          - generic [ref=f2e75]:
+            - generic [ref=f2e76]:
+              - heading "Software Engineer" [level=3] [ref=f2e77]
+              - paragraph [ref=f2e78]: REEA Digital Limited · Dhaka, Bangladesh
+            - paragraph [ref=f2e79]: May – Aug 2026
+          - list [ref=f2e80]:
+            - listitem [ref=f2e81]: Architected an academic management platform with Spring Boot, Spring Security, Thymeleaf, and MySQL, following SOLID principles.
+            - listitem [ref=f2e82]: Built caching, pre-warming, logging, and JSON backup and restore services.
+            - listitem [ref=f2e83]: Integrated REST APIs with Spring WebClient and automated fallback handling.
+        - article [ref=f2e84]:
+          - generic [ref=f2e85]:
+            - generic [ref=f2e86]:
+              - heading "Web Developer (Team Lead)" [level=3] [ref=f2e87]
+              - paragraph [ref=f2e88]: AV Tech · Dhaka, Bangladesh
+            - paragraph [ref=f2e89]: Jan – Apr 2026
+          - list [ref=f2e90]:
+            - listitem [ref=f2e91]: Built and deployed the Jonotar Dol full-stack platform with React, Tailwind CSS, and Express.js.
+            - listitem [ref=f2e92]: Configured production hosting, domains, and live client deployments.
+            - listitem [ref=f2e93]: Fixed production defects, improved site speed and SEO, and shipped updates.
+    - generic [ref=f2e95]:
+      - heading "My skills what i know" [level=2] [ref=f2e96]
+      - generic [ref=f2e98]:
+        - article [ref=f2e99]:
+          - heading "Languages" [level=3] [ref=f2e100]:
+            - generic [aria-hidden] [ref=f2e101]: 
+            - text: Languages
+          - generic [ref=f2e102]:
+            - generic [ref=f2e103]: Java
+            - generic [ref=f2e104]: Python
+            - generic [ref=f2e105]: TypeScript
+            - generic [ref=f2e106]: JavaScript
+            - generic [ref=f2e107]: R
+            - generic [ref=f2e108]: C++
+            - generic [ref=f2e109]: SQL
+            - generic [ref=f2e110]: Bash
+        - article [ref=f2e111]:
+          - heading "Backend & Web" [level=3] [ref=f2e112]:
+            - generic [aria-hidden] [ref=f2e113]: 
+            - text: Backend & Web
+          - generic [ref=f2e114]:
+            - generic [ref=f2e115]: Spring Boot
+            - generic [ref=f2e116]: Spring Security
+            - generic [ref=f2e117]: Thymeleaf
+            - generic [ref=f2e118]: FastAPI
+            - generic [ref=f2e119]: Express.js
+            - generic [ref=f2e120]: React
+            - generic [ref=f2e121]: Next.js
+            - generic [ref=f2e122]: Tailwind CSS
+            - generic [ref=f2e123]: Django
+            - generic [ref=f2e124]: Qt
+        - article [ref=f2e125]:
+          - heading "AI & Machine Learning" [level=3] [ref=f2e126]:
+            - generic [aria-hidden] [ref=f2e127]: 
+            - text: AI & Machine Learning
+          - generic [ref=f2e128]:
+            - generic [ref=f2e129]: PyTorch
+            - generic [ref=f2e130]: PyTorch Geometric
+            - generic [ref=f2e131]: TensorFlow
+            - generic [ref=f2e132]: Scikit-learn
+            - generic [ref=f2e133]: LangChain
+            - generic [ref=f2e134]: Hugging Face
+            - generic [ref=f2e135]: ONNX
+            - generic [ref=f2e136]: MLflow
+            - generic [ref=f2e137]: NLP
+            - generic [ref=f2e138]: Computer Vision
+        - article [ref=f2e139]:
+          - heading "Data & Databases" [level=3] [ref=f2e140]:
+            - generic [aria-hidden] [ref=f2e141]: 
+            - text: Data & Databases
+          - generic [ref=f2e142]:
+            - generic [ref=f2e143]: MySQL
+            - generic [ref=f2e144]: PostgreSQL
+            - generic [ref=f2e145]: SQLite
+            - generic [ref=f2e146]: MongoDB
+            - generic [ref=f2e147]: Redis
+            - generic [ref=f2e148]: MS SQL
+            - generic [ref=f2e149]: Oracle SQL
+            - generic [ref=f2e150]: GraphQL
+            - generic [ref=f2e151]: Prisma
+            - generic [ref=f2e152]: SQLAlchemy
+        - article [ref=f2e153]:
+          - heading "Architecture" [level=3] [ref=f2e154]:
+            - generic [aria-hidden] [ref=f2e155]: 
+            - text: Architecture
+          - generic [ref=f2e156]:
+            - generic [ref=f2e157]: REST APIs
+            - generic [ref=f2e158]: Microservices
+            - generic [ref=f2e159]: SOLID
+            - generic [ref=f2e160]: DDD
+            - generic [ref=f2e161]: MVC
+            - generic [ref=f2e162]: RBAC
+            - generic [ref=f2e163]: 5NF normalization
+        - article [ref=f2e164]:
+          - heading "Cloud & DevOps" [level=3] [ref=f2e165]:
+            - generic [aria-hidden] [ref=f2e166]: 
+            - text: Cloud & DevOps
+          - generic [ref=f2e167]:
+            - generic [ref=f2e168]: AWS
+            - generic [ref=f2e169]: GCP
+            - generic [ref=f2e170]: Docker
+            - generic [ref=f2e171]: Docker Compose
+            - generic [ref=f2e172]: Kubernetes
+            - generic [ref=f2e173]: Git
+            - generic [ref=f2e174]: GitHub Actions
+            - generic [ref=f2e175]: Linux
+            - generic [ref=f2e176]: Postman
+            - generic [ref=f2e177]: Jira
+        - article [ref=f2e178]:
+          - heading "Tools & Analytics" [level=3] [ref=f2e179]:
+            - generic [aria-hidden] [ref=f2e180]: 
+            - text: Tools & Analytics
+          - generic [ref=f2e181]:
+            - generic [ref=f2e182]: Anaconda
+            - generic [ref=f2e183]: Google Colab
+            - generic [ref=f2e184]: Power BI
+            - generic [ref=f2e185]: n8n
+            - generic [ref=f2e186]: Qiskit
+            - generic [ref=f2e187]: MLflow
+        - article [ref=f2e188]:
+          - heading "Research & Methods" [level=3] [ref=f2e189]:
+            - generic [aria-hidden] [ref=f2e190]: 
+            - text: Research & Methods
+          - generic [ref=f2e191]:
+            - generic [ref=f2e192]: Deep Learning
+            - generic [ref=f2e193]: Graph ML
+            - generic [ref=f2e194]: Diffusion GNNs
+            - generic [ref=f2e195]: Neural Architecture Search
+            - generic [ref=f2e196]: Statistical Analysis
+            - generic [ref=f2e197]: Optimization
+        - article [ref=f2e198]:
+          - heading "Creative & Professional" [level=3] [ref=f2e199]:
+            - generic [aria-hidden] [ref=f2e200]: 
+            - text: Creative & Professional
+          - generic [ref=f2e201]:
+            - generic [ref=f2e202]: Problem Solving
+            - generic [ref=f2e203]: Collaboration
+            - generic [ref=f2e204]: Graphic Design
+            - generic [ref=f2e205]: Brand Identity
+            - generic [ref=f2e206]: Video Animation
+    - generic [ref=f2e208]:
+      - heading "Selected projects SELECTED WORK" [level=2] [ref=f2e209]
+      - generic [ref=f2e210]:
+        - article [ref=f2e211]:
+          - generic [ref=f2e212]: Research · Graph Neural Networks
+          - heading "Facial Micro-Expression Recognition" [level=3] [ref=f2e213]
+          - paragraph [ref=f2e214]: Lightweight graph neural network for facial micro-expression recognition, with 0.42M parameters and 97% reported accuracy across CASME II, SAMM, and CK+ datasets.
+          - link "View on GitHub" [ref=f2e215] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/LGCN
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=f2e216]: ↗
+        - article [ref=f2e217]:
+          - generic [ref=f2e218]: Full-stack · Academic Software
+          - heading "Academic Management System" [level=3] [ref=f2e219]
+          - paragraph [ref=f2e220]: Academic administration platform with role-based access control, normalized relational data, and containerized deployment.
+          - link "View on GitHub" [ref=f2e221] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/finder
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=f2e222]: ↗
+        - article [ref=f2e223]:
+          - generic [ref=f2e224]: AI · Natural Language Processing
+          - heading "Bangla TTS Synthesis System" [level=3] [ref=f2e225]
+          - paragraph [ref=f2e226]: Bangla text-to-speech pipeline with Unicode normalization, grapheme preprocessing, and audio waveform synthesis.
+          - link "View on GitHub" [ref=f2e227] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/bangla_tts
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=f2e228]: ↗
+        - article [ref=f2e229]:
+          - generic [ref=f2e230]: Web Application · PHP
+          - heading "Car Rental System" [level=3] [ref=f2e231]
+          - paragraph [ref=f2e232]: A web-based car rental project from my featured GitHub work.
+          - link "View on GitHub" [ref=f2e233] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/Car-Rental-System
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=f2e234]: ↗
+        - article [ref=f2e235]:
+          - generic [ref=f2e236]: Computer Vision
+          - heading "CVPR Project" [level=3] [ref=f2e237]
+          - paragraph [ref=f2e238]: A computer-vision project featured in my GitHub profile.
+          - link "View on GitHub" [ref=f2e239] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/cvpr
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=f2e240]: ↗
+        - article [ref=f2e241]:
+          - generic [ref=f2e242]: Desktop Application · PyQt
+          - heading "PyQt for Windows" [level=3] [ref=f2e243]
+          - paragraph [ref=f2e244]: A PyQt5 project built for Windows desktop environments.
+          - link "View on GitHub" [ref=f2e245] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/pyqt5_for_windows
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=f2e246]: ↗
+        - article [ref=f2e247]:
+          - generic [ref=f2e248]: Data Science
+          - heading "IDS Final Project" [level=3] [ref=f2e249]
+          - paragraph [ref=f2e250]: A group data-science project featured in my GitHub profile.
+          - link "View on GitHub" [ref=f2e251] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/ids_final_project_group_11
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=f2e252]: ↗
+    - generic [ref=f2e254]:
+      - heading "Certifications & publication PUBLICATION & CONTINUOUS LEARNING" [level=2] [ref=f2e255]
+      - generic [ref=f2e256]:
+        - article [ref=f2e257]:
+          - heading "Facial Micro-Expression Recognition" [level=3] [ref=f2e258]
+          - paragraph [ref=f2e259]: Springer LNNS · ICDMIS 2026
+          - generic [ref=f2e260]: Publication
+        - article [ref=f2e261]:
+          - heading "Train a Small Language Model" [level=3] [ref=f2e262]
+          - paragraph [ref=f2e263]: Google DeepMind · Aug 2026
+          - generic [ref=f2e264]: "Certificate ID: 27329030"
+        - article [ref=f2e265]:
+          - heading "Machine Learning Operations (MLOps) for Generative AI" [level=3] [ref=f2e266]
+          - paragraph [ref=f2e267]: Google Cloud · Jul 2026
+          - generic [ref=f2e268]: "Certificate ID: 25472867"
+        - article [ref=f2e269]:
+          - heading "Career Essentials in Generative AI" [level=3] [ref=f2e270]
+          - paragraph [ref=f2e271]: Microsoft & LinkedIn · Jan 2026
+          - generic [ref=f2e272]: Professional certificate
+        - article [ref=f2e273]:
+          - heading "Advanced Graph Neural Network" [level=3] [ref=f2e274]
+          - paragraph [ref=f2e275]: LinkedIn Learning · Jan 2026
+          - generic [ref=f2e276]: Course certificate
+        - article [ref=f2e277]:
+          - heading "Python for Data Science, AI & Development" [level=3] [ref=f2e278]
+          - paragraph [ref=f2e279]: IBM · Apr 2023
+          - generic [ref=f2e280]: "Certificate ID: N7KXEBJPHQJE"
+        - article [ref=f2e281]:
+          - heading "IT Essentials" [level=3] [ref=f2e282]
+          - paragraph [ref=f2e283]: Cisco · 2021
+          - generic [ref=f2e284]: Course certificate
+    - generic [ref=f2e286]:
+      - heading "Contact me get in touch" [level=2] [ref=f2e287]
+      - generic [ref=f2e288]:
+        - generic [ref=f2e289]:
+          - generic [ref=f2e290]: Get in Touch
+          - paragraph [ref=f2e291]: For software engineering, machine-learning research, or collaboration inquiries, feel free to get in touch.
+          - generic [ref=f2e292]:
+            - generic [ref=f2e293]:
+              - generic [aria-hidden] [ref=f2e294]: 
+              - generic [ref=f2e295]:
+                - generic [ref=f2e296]: Name
+                - generic [ref=f2e297]: Sad Bin Siddique
+            - generic [ref=f2e298]:
+              - generic [aria-hidden] [ref=f2e299]: 
+              - generic [ref=f2e300]:
+                - generic [ref=f2e301]: Address
+                - generic [ref=f2e302]: Dhaka, Bangladesh
+            - generic [ref=f2e303]:
+              - generic [aria-hidden] [ref=f2e304]: 
+              - generic [ref=f2e305]:
+                - generic [ref=f2e306]: Email
+                - link "sadbinsiddique@gmail.com" [ref=f2e308] [cursor=pointer]:
+                  - /url: mailto:sadbinsiddique@gmail.com
+            - generic [ref=f2e309]:
+              - generic [aria-hidden] [ref=f2e310]: 
+              - generic [ref=f2e311]:
+                - generic [ref=f2e312]: Phone
+                - link "+880 1881-987108" [ref=f2e314] [cursor=pointer]:
+                  - /url: tel:+8801881987108
+            - generic [ref=f2e315]:
+              - generic [aria-hidden] [ref=f2e316]: 
+              - generic [ref=f2e317]:
+                - generic [ref=f2e318]: Academic email
+                - link "21-46005-2@student.aiub.edu" [ref=f2e320] [cursor=pointer]:
+                  - /url: mailto:21-46005-2@student.aiub.edu
+        - generic [ref=f2e321]:
+          - generic [ref=f2e322]: Message me
+          - generic [ref=f2e323]:
+            - generic [ref=f2e324]:
+              - textbox "Name" [ref=f2e326]:
+                - /placeholder: Name…
+              - textbox "Email" [ref=f2e328]:
+                - /placeholder: Email…
+            - textbox "Subject" [ref=f2e330]:
+              - /placeholder: Subject…
+            - textbox "Message" [ref=f2e332]:
+              - /placeholder: Your message…
+            - button "Send message" [ref=f2e334] [cursor=pointer]
+  - contentinfo [ref=f2e335]:
+    - generic [ref=f2e336]:
+      - text: Created by
+      - link "Siam" [ref=f2e337] [cursor=pointer]:
+        - /url: https://sadbinsiddique.github.io
+      - text: · © 2021–2026 All rights reserved.

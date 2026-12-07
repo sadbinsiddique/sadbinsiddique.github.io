@@ -1,0 +1,288 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#home"
+  - button "Scroll to top":
+    - generic [aria-hidden]: 
+  - navigation "Main navigation" [ref=e3]:
+    - generic [ref=e4]:
+      - link "Portfolio home" [ref=e6] [cursor=pointer]:
+        - /url: "#home"
+        - text: Portfolio.
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Home" [ref=e9] [cursor=pointer]:
+            - /url: "#home"
+        - listitem [ref=e10]:
+          - link "About" [ref=e11] [cursor=pointer]:
+            - /url: "#about"
+        - listitem [ref=e12]:
+          - link "Experience" [ref=e13] [cursor=pointer]:
+            - /url: "#experience"
+        - listitem [ref=e14]:
+          - link "Projects" [ref=e15] [cursor=pointer]:
+            - /url: "#projects"
+        - listitem [ref=e16]:
+          - link "Skills" [ref=e17] [cursor=pointer]:
+            - /url: "#skills"
+        - listitem [ref=e18]:
+          - link "Certifications" [ref=e19] [cursor=pointer]:
+            - /url: "#certifications"
+        - listitem [ref=e20]:
+          - link "Contact" [ref=e21] [cursor=pointer]:
+            - /url: "#contact"
+      - text: 
+  - main [ref=e22]:
+    - generic [ref=e24]:
+      - img "Portrait of Sad Bin Siddique" [ref=e26]
+      - generic [ref=e27]:
+        - generic [ref=e28]: Software Engineer · Dhaka, Bangladesh
+        - generic [ref=e29]: Sad Bin Siddique
+        - generic [ref=e30]: Software Engineer & ML Engineer
+        - paragraph [ref=e31]: Computer Science graduate with 6 months of hands-on software engineering experience, building scalable backend systems, production web platforms, and machine-learning research projects.
+        - generic [ref=e32]:
+          - link "Get in touch" [ref=e33] [cursor=pointer]:
+            - /url: "#contact"
+            - text: Get in touch
+            - generic [aria-hidden] [ref=e34]: ↗
+          - link "Explore résumé" [ref=e35] [cursor=pointer]:
+            - /url: "#experience"
+            - text: Explore résumé
+            - generic [aria-hidden] [ref=e36]: ↓
+          - button "Print / Save résumé" [ref=e37] [cursor=pointer]
+        - generic "Professional profiles" [ref=e38]:
+          - link "GitHub" [ref=e39] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique
+          - link "LinkedIn" [ref=e40] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/sadbinsiddique
+          - link "ORCID" [ref=e41] [cursor=pointer]:
+            - /url: https://orcid.org/0009-0004-7252-4177
+          - link "Kaggle" [ref=e42] [cursor=pointer]:
+            - /url: https://www.kaggle.com/sadbinsiddique
+    - generic [ref=e44]:
+      - heading "About me who i am" [level=2] [ref=e45]
+      - generic [ref=e46]:
+        - generic [ref=e48]:
+          - generic [ref=e49]: Education
+          - heading "American International University–Bangladesh" [level=3] [ref=e50]
+          - paragraph [ref=e51]: B.Sc. in Computer Science & EngineeringMajor in Computational Theory
+          - generic [ref=e52]: American International University–Bangladesh2021–2026 · CGPA 3.02 / 4.00
+        - generic [ref=e53]:
+          - generic [ref=e54]: Research-minded engineer, focused on useful outcomes.
+          - paragraph [ref=e55]: I build maintainable software and machine-learning systems, bringing research ideas into practical applications. My work spans backend architecture, web platforms, and deep-learning pipelines. I founded CognizeX and lead its Deep Fusion Cell. My research interests include computer vision, natural language processing, spatial and spectral learning, graph machine learning, neural architecture search, and multimodal systems.
+          - generic "Research interests" [ref=e56]:
+            - generic [ref=e57]: Computer Vision
+            - generic [ref=e58]: Natural Language Processing
+            - generic [ref=e59]: Graph ML
+            - generic [ref=e60]: Neural Architecture Search
+            - generic [ref=e61]: Diffusion GNNs
+            - generic [ref=e62]: Multimodal AI
+            - generic [ref=e63]: Domain-specific LLMs
+          - link "Explore selected work" [ref=e64] [cursor=pointer]:
+            - /url: "#projects"
+            - text: Explore selected work
+            - generic [aria-hidden] [ref=e65]: ↗
+    - generic [ref=e67]:
+      - heading "Experience CAREER HISTORY" [level=2] [ref=e68]
+      - generic [ref=e69]:
+        - article [ref=e70]:
+          - generic [ref=e71]:
+            - generic [ref=e72]:
+              - heading "Software Engineer" [level=3] [ref=e73]
+              - paragraph [ref=e74]: REEA Digital Limited · Dhaka, Bangladesh
+            - paragraph [ref=e75]: May – Aug 2026
+          - list [ref=e76]:
+            - listitem [ref=e77]: Architected an academic management platform with Spring Boot, Spring Security, Thymeleaf, and MySQL, following SOLID principles.
+            - listitem [ref=e78]: Built caching, pre-warming, logging, and JSON backup and restore services.
+            - listitem [ref=e79]: Integrated REST APIs with Spring WebClient and automated fallback handling.
+        - article [ref=e80]:
+          - generic [ref=e81]:
+            - generic [ref=e82]:
+              - heading "Web Developer (Team Lead)" [level=3] [ref=e83]
+              - paragraph [ref=e84]: AV Tech · Dhaka, Bangladesh
+            - paragraph [ref=e85]: Jan – Apr 2026
+          - list [ref=e86]:
+            - listitem [ref=e87]: Built and deployed the Jonotar Dol full-stack platform with React, Tailwind CSS, and Express.js.
+            - listitem [ref=e88]: Configured production hosting, domains, and live client deployments.
+            - listitem [ref=e89]: Fixed production defects, improved site speed and SEO, and shipped updates.
+    - generic [ref=e91]:
+      - heading "My skills what i know" [level=2] [ref=e92]
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - generic [ref=e95]: A practical toolkit across software and AI.
+          - paragraph [ref=e96]: From backend engineering to machine learning, I use the right tools to build reliable, maintainable products.
+          - link "View certifications" [ref=e97] [cursor=pointer]:
+            - /url: "#certifications"
+            - text: View certifications
+            - generic [aria-hidden] [ref=e98]: ↗
+        - generic [ref=e99]:
+          - article [ref=e100]:
+            - heading "Languages" [level=3] [ref=e101]
+            - paragraph [ref=e102]: Java, Python, TypeScript, JavaScript, R, C++, SQL, Bash
+          - article [ref=e103]:
+            - heading "Backend & Web" [level=3] [ref=e104]
+            - paragraph [ref=e105]: Spring Boot, Spring Security, Thymeleaf, FastAPI, Express.js, React, Next.js, Tailwind CSS, Django, Qt
+          - article [ref=e106]:
+            - heading "AI & Machine Learning" [level=3] [ref=e107]
+            - paragraph [ref=e108]: PyTorch, PyTorch Geometric, TensorFlow, Scikit-learn, LangChain, Hugging Face, ONNX, MLflow, NLP, Computer Vision
+          - article [ref=e109]:
+            - heading "Data & Databases" [level=3] [ref=e110]
+            - paragraph [ref=e111]: MySQL, PostgreSQL, SQLite, MongoDB, Redis, MS SQL, Oracle SQL, GraphQL, Prisma, SQLAlchemy
+          - article [ref=e112]:
+            - heading "Architecture" [level=3] [ref=e113]
+            - paragraph [ref=e114]: REST APIs, Microservices, SOLID, DDD, MVC, RBAC, 5NF normalization
+          - article [ref=e115]:
+            - heading "Cloud & DevOps" [level=3] [ref=e116]
+            - paragraph [ref=e117]: AWS, GCP, Docker, Docker Compose, Kubernetes, Git, GitHub Actions, Linux, Postman, Jira
+          - article [ref=e118]:
+            - heading "Tools & Analytics" [level=3] [ref=e119]
+            - paragraph [ref=e120]: Anaconda, Google Colab, Power BI, n8n, Qiskit, MLflow
+          - article [ref=e121]:
+            - heading "Research & Methods" [level=3] [ref=e122]
+            - paragraph [ref=e123]: Deep learning, graph ML, diffusion GNNs, neural architecture search, statistical analysis, optimization
+          - article [ref=e124]:
+            - heading "Creative & Professional" [level=3] [ref=e125]
+            - paragraph [ref=e126]: Problem solving, cross-functional collaboration, graphic design, brand identity, and video animation
+    - generic [ref=e128]:
+      - heading "Selected projects SELECTED WORK" [level=2] [ref=e129]
+      - generic [ref=e130]:
+        - article [ref=e131]:
+          - generic [ref=e132]: Research · Graph Neural Networks
+          - heading "Facial Micro-Expression Recognition" [level=3] [ref=e133]
+          - paragraph [ref=e134]: Lightweight graph neural network for facial micro-expression recognition, with 0.42M parameters and 97% reported accuracy across CASME II, SAMM, and CK+ datasets.
+          - link "View on GitHub" [ref=e135] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/LGCN
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=e136]: ↗
+        - article [ref=e137]:
+          - generic [ref=e138]: Full-stack · Academic Software
+          - heading "Academic Management System" [level=3] [ref=e139]
+          - paragraph [ref=e140]: Academic administration platform with role-based access control, normalized relational data, and containerized deployment.
+          - link "View on GitHub" [ref=e141] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/finder
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=e142]: ↗
+        - article [ref=e143]:
+          - generic [ref=e144]: AI · Natural Language Processing
+          - heading "Bangla TTS Synthesis System" [level=3] [ref=e145]
+          - paragraph [ref=e146]: Bangla text-to-speech pipeline with Unicode normalization, grapheme preprocessing, and audio waveform synthesis.
+          - link "View on GitHub" [ref=e147] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/bangla_tts
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=e148]: ↗
+        - article [ref=e149]:
+          - generic [ref=e150]: Web Application · PHP
+          - heading "Car Rental System" [level=3] [ref=e151]
+          - paragraph [ref=e152]: A web-based car rental project from my featured GitHub work.
+          - link "View on GitHub" [ref=e153] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/Car-Rental-System
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=e154]: ↗
+        - article [ref=e155]:
+          - generic [ref=e156]: Computer Vision
+          - heading "CVPR Project" [level=3] [ref=e157]
+          - paragraph [ref=e158]: A computer-vision project featured in my GitHub profile.
+          - link "View on GitHub" [ref=e159] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/cvpr
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=e160]: ↗
+        - article [ref=e161]:
+          - generic [ref=e162]: Desktop Application · PyQt
+          - heading "PyQt for Windows" [level=3] [ref=e163]
+          - paragraph [ref=e164]: A PyQt5 project built for Windows desktop environments.
+          - link "View on GitHub" [ref=e165] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/pyqt5_for_windows
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=e166]: ↗
+        - article [ref=e167]:
+          - generic [ref=e168]: Data Science
+          - heading "IDS Final Project" [level=3] [ref=e169]
+          - paragraph [ref=e170]: A group data-science project featured in my GitHub profile.
+          - link "View on GitHub" [ref=e171] [cursor=pointer]:
+            - /url: https://github.com/sadbinsiddique/ids_final_project_group_11
+            - text: View on GitHub
+            - generic [aria-hidden] [ref=e172]: ↗
+    - generic [ref=e174]:
+      - heading "Certifications & publication PUBLICATION & CONTINUOUS LEARNING" [level=2] [ref=e175]
+      - generic [ref=e176]:
+        - article [ref=e177]:
+          - heading "Facial Micro-Expression Recognition" [level=3] [ref=e178]
+          - paragraph [ref=e179]: Springer LNNS · ICDMIS 2026
+          - generic [ref=e180]: Publication
+        - article [ref=e181]:
+          - heading "Train a Small Language Model" [level=3] [ref=e182]
+          - paragraph [ref=e183]: Google DeepMind · Aug 2026
+          - generic [ref=e184]: "Certificate ID: 27329030"
+        - article [ref=e185]:
+          - heading "Machine Learning Operations (MLOps) for Generative AI" [level=3] [ref=e186]
+          - paragraph [ref=e187]: Google Cloud · Jul 2026
+          - generic [ref=e188]: "Certificate ID: 25472867"
+        - article [ref=e189]:
+          - heading "Career Essentials in Generative AI" [level=3] [ref=e190]
+          - paragraph [ref=e191]: Microsoft & LinkedIn · Jan 2026
+          - generic [ref=e192]: Professional certificate
+        - article [ref=e193]:
+          - heading "Advanced Graph Neural Network" [level=3] [ref=e194]
+          - paragraph [ref=e195]: LinkedIn Learning · Jan 2026
+          - generic [ref=e196]: Course certificate
+        - article [ref=e197]:
+          - heading "Python for Data Science, AI & Development" [level=3] [ref=e198]
+          - paragraph [ref=e199]: IBM · Apr 2023
+          - generic [ref=e200]: "Certificate ID: N7KXEBJPHQJE"
+        - article [ref=e201]:
+          - heading "IT Essentials" [level=3] [ref=e202]
+          - paragraph [ref=e203]: Cisco · 2021
+          - generic [ref=e204]: Course certificate
+    - generic [ref=e206]:
+      - heading "Contact me get in touch" [level=2] [ref=e207]
+      - generic [ref=e208]:
+        - generic [ref=e209]:
+          - generic [ref=e210]: Get in Touch
+          - paragraph [ref=e211]: For software engineering, machine-learning research, or collaboration inquiries, feel free to get in touch.
+          - generic [ref=e212]:
+            - generic [ref=e213]:
+              - generic [aria-hidden] [ref=e214]: 
+              - generic [ref=e215]:
+                - generic [ref=e216]: Name
+                - generic [ref=e217]: Sad Bin Siddique
+            - generic [ref=e218]:
+              - generic [aria-hidden] [ref=e219]: 
+              - generic [ref=e220]:
+                - generic [ref=e221]: Address
+                - generic [ref=e222]: Dhaka, Bangladesh
+            - generic [ref=e223]:
+              - generic [aria-hidden] [ref=e224]: 
+              - generic [ref=e225]:
+                - generic [ref=e226]: Email
+                - link "sadbinsiddique@gmail.com" [ref=e228] [cursor=pointer]:
+                  - /url: mailto:sadbinsiddique@gmail.com
+            - generic [ref=e229]:
+              - generic [aria-hidden] [ref=e230]: 
+              - generic [ref=e231]:
+                - generic [ref=e232]: Phone
+                - link "+880 1881-987108" [ref=e234] [cursor=pointer]:
+                  - /url: tel:+8801881987108
+            - generic [ref=e235]:
+              - generic [aria-hidden] [ref=e236]: 
+              - generic [ref=e237]:
+                - generic [ref=e238]: Academic email
+                - link "21-46005-2@student.aiub.edu" [ref=e240] [cursor=pointer]:
+                  - /url: mailto:21-46005-2@student.aiub.edu
+        - generic [ref=e241]:
+          - generic [ref=e242]: Message me
+          - generic [ref=e243]:
+            - generic [ref=e244]:
+              - textbox "Name" [ref=e246]:
+                - /placeholder: Name…
+              - textbox "Email" [ref=e248]:
+                - /placeholder: Email…
+            - textbox "Subject" [ref=e250]:
+              - /placeholder: Subject…
+            - textbox "Message" [ref=e252]:
+              - /placeholder: Your message…
+            - button "Send message" [ref=e254] [cursor=pointer]
+  - contentinfo [ref=e255]:
+    - generic [ref=e256]:
+      - text: Created by
+      - link "Siam" [ref=e257] [cursor=pointer]:
+        - /url: https://sadbinsiddique.github.io
+      - text: · © 2021–2026 All rights reserved.
